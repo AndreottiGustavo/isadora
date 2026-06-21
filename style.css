@@ -1,3 +1,13 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    overflow-x: hidden;
+}
+
 body {
     font-family: Arial, Helvetica, sans-serif;
 
@@ -41,6 +51,12 @@ body {
 .container {
     max-width: 900px;
     margin: auto;
+    width: 100%;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
 }
 
 .hero {
@@ -159,6 +175,8 @@ h2 {
     width: 200px;
 
     height: 260px;
+
+    max-width: 100%;
 
     object-fit: cover;
 
@@ -707,6 +725,8 @@ button:hover {
 
     height: 100%;
 
+    max-width: none;
+
     object-fit: cover;
 
     display: block;
@@ -757,6 +777,7 @@ button:hover {
     overflow: hidden;
 
     width: 100%;
+    max-width: 100%;
 
     margin-top: 20px;
 
@@ -800,25 +821,122 @@ button:hover {
     }
 }
 
+.criterios-fixos {
+
+    margin: 16px 0 0;
+
+    padding-left: 1.25rem;
+
+    line-height: 1.5;
+}
+
+.criterios-fixos li {
+
+    margin-bottom: 10px;
+
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
 @media (max-width: 640px) {
 
+    body {
+        padding: 16px;
+    }
+
+    .hero-content {
+        padding: 20px 16px;
+    }
+
+    h1 {
+        font-size: 1.35rem;
+        line-height: 1.35;
+    }
+
+    h2 {
+        font-size: 1.15rem;
+    }
+
+    .card,
+    .result {
+        padding: 16px;
+        margin-bottom: 16px;
+    }
+
+    .subtitle {
+        font-size: 0.95rem;
+        margin-bottom: 20px;
+    }
+
     .dados-layout {
-
         flex-direction: column;
-
         align-items: stretch;
+        gap: 16px;
     }
 
     .dados-foto {
-
         width: 100%;
-
-        max-width: 280px;
-
-        height: auto;
-
-        aspect-ratio: 3 / 4;
-
+        max-width: 180px;
+        height: 220px;
         margin: 0 auto;
+    }
+
+    .criterios-fixos {
+        font-size: 0.9rem;
+        padding-left: 1rem;
+    }
+
+    .criterios-fixos li {
+        margin-bottom: 8px;
+    }
+
+    .approval {
+        font-size: 1.25rem;
+    }
+
+    .approval-wrapper {
+        flex-wrap: wrap;
+        gap: 6px;
+        margin: 16px 0;
+    }
+
+    .sparkle {
+        font-size: 1.4rem;
+    }
+
+    .result h3 {
+        font-size: 1.5rem;
+    }
+
+    .btn-confetes {
+        padding: 14px 24px;
+        font-size: 1rem;
+    }
+
+    .resposta-emergencia {
+        padding: 20px 16px;
+    }
+
+    .resposta-passos {
+        max-width: 100%;
+    }
+
+    .btn-whatsapp {
+        padding: 12px 20px;
+        font-size: 0.9rem;
+    }
+
+    .torcida-grid {
+        gap: 20px;
+    }
+
+    .ticker span {
+        font-size: 0.9rem;
+        margin-right: 30px;
+    }
+
+    .badge {
+        font-size: 0.9rem;
+        padding: 10px 14px;
     }
 }
