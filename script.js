@@ -220,7 +220,6 @@ function mostrarResposta(tipo) {
                 <p class="resposta-detalhe">
                     Continue estudando e sendo a futura médica brilhante que você já é.
                 </p>
-                ${blocoCarinho()}
             </div>
         `;
     }
@@ -240,7 +239,6 @@ function mostrarResposta(tipo) {
                     <li><span class="passo-emoji">🪡</span> Fazer uma sutura imaginária</li>
                     <li><span class="passo-emoji">🧠</span> Parar de inventar cenários catastróficos</li>
                 </ul>
-                ${blocoCarinho()}
             </div>
         `;
     }
